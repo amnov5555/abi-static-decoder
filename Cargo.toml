@@ -1,0 +1,9 @@
+[package]
+name = "abi-static-decoder"
+version = "0.1.0"
+edition = "2021"
+authors = ["Camille Girard"]
+description = "Static ABI return data decoder CLI"
+license = "MIT"
+
+[dependencies]
